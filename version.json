@@ -1,8 +1,9 @@
 {
-  "build": 10,
-  "version": "1.0 BETA 10",
+  "build": 11,
+  "version": "1.0 BETA 11",
   "apk": "DiarioMachine-BETA.apk",
   "notes": [
-    "Aggiornamenti automatici: da ora le nuove versioni arrivano con il pulsante AGGIORNA"
+    "Prova del popup di aggiornamento: se leggi questo messaggio, funziona!",
+    "Nessun'altra modifica rispetto alla BETA 10"
   ]
 }
